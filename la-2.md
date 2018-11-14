@@ -9,4 +9,11 @@
 
 ⋅⋅⋅Aqui tampoc.⋅⋅
 
+| coge        | un           | Mechero  |
+| ------------- |:-------------:| -----:|
+| tiralo      | a la | lava|
+| las     | veces      |   que te |
+| de la | real     |    gana |
+
+
 https://github.com/casis99/Markdown/wiki
