@@ -9,4 +9,4 @@
 
 ⋅⋅⋅Aqui tampoc.⋅⋅
 
-[Next]:
+https://github.com/casis99/Markdown/wiki
