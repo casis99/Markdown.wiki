@@ -11,4 +11,4 @@
 
 
 
-[Next]: 
+[Next]: https://github.com/casis99/Markdown/wiki/la-2
